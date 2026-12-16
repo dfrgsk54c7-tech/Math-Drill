@@ -1,0 +1,9 @@
+# 这个仓库只用于发布「计算训练台」静态网页。
+# 忽略工作区里其他所有内容，只放行下面白名单，避免误提交隐私文件。
+*
+!/.gitignore
+!/index.html
+!/icon.svg
+!/.github/
+!/.github/workflows/
+!/.github/workflows/deploy-math-drill.yml
